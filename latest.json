@@ -1,1 +1,1 @@
-{ "version": "0.1.30", "file": "LoL Coach Update 0.1.30.bat", "sha256": "5ba4b9a9358ebe03cfba33da3371af2884934e5bb425153767c7ff4383e117d7", "notes": "Cleanup pass + Update button in Settings." }
+{ "version": "0.1.32", "file": "LoL Coach Update 0.1.32.bat", "sha256": "1f911b273136a10d457f7c7d3b5f0cdb2b894786123780c22f3ba8e1e13ce116", "notes": "Settings: simpler by default, Developer switch shows all settings." }
