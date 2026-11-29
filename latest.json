@@ -1,1 +1,1 @@
-{ "version": "0.1.32", "file": "LoL Coach Update 0.1.32.bat", "sha256": "1f911b273136a10d457f7c7d3b5f0cdb2b894786123780c22f3ba8e1e13ce116", "notes": "Settings: simpler by default, Developer switch shows all settings." }
+{ "version": "0.1.33", "file": "LoL Coach Update 0.1.33.bat", "sha256": "59648c6dd29e5bf95ca07031030f226a67eb757a03394d505ca1f79270c8eecc", "notes": "Fix: update window error at the end (\"batch file cannot be found\")." }
