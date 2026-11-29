@@ -1,1 +1,1 @@
-{ "version": "0.1.34", "file": "LoL Coach Update 0.1.34.bat", "sha256": "dfd2f1bd95dad6e70c13ac79a231fbb2bcb073146628f829832895c92d295401", "notes": "Update check sees new versions right away." }
+{ "version": "0.1.35", "file": "LoL Coach Update 0.1.35.bat", "sha256": "e6aa5b706e1139643256096b7e577ea5bd7a3471413b86153218e9ce295fc6de", "notes": "Settings re-sorted in game order; Goals moved into After the game" }
