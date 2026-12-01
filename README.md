@@ -20,4 +20,8 @@ Needs Windows 10 or 11 and the League client.
 
 ---
 
-This folder also holds `latest.json` and the newest update file, which the app reads when you click Update.
+What's in here:
+
+- `download/Install-LoL-Coach.bat` – the installer (full download, new installs). Same file as on the [Download release](https://github.com/trutleai-hub/lol-coach-updates/releases/tag/install).
+- `updates/` – the newest update for apps that are already installed. You don't need it: the app gets it itself.
+- `latest.json` – which update is newest (read by the app).
